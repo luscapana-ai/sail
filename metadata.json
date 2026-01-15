@@ -1,0 +1,9 @@
+{
+  "name": "Copy of SailMate - AI Sailing Companion",
+  "description": "A comprehensive sailing application featuring an AI-powered encyclopedia, marketplace market research, visual analysis for boat parts, tactical thinking mode, marina discovery, and smart AI-generated checklists.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
